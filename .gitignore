@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+
+# Local Excel inputs/outputs
+*.xlsx
+
+# Nested local repo copy
+Data_matching/
